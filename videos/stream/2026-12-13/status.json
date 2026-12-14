@@ -7,5 +7,7 @@
   "status": "fertig",
   "gebaut_am": "2026-12-14T14:28:47",
   "ueberschrift": "DAS WAR KEIN GLÜCK",
-  "ton": "OBS-Spur 1 komplett"
+  "ton": "OBS-Spur 1 komplett",
+  "commit": "3d671da923f92343bf8d52f382a0d05d35f0b18b",
+  "branch": "claude/project-thread-mclbli"
 }
