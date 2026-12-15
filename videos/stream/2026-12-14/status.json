@@ -6,5 +6,7 @@
   "mb": 24.0,
   "status": "fertig",
   "gebaut_am": "2026-12-15T02:36:56",
-  "ueberschrift": "DAS WAR KEIN GLÜCK"
+  "ueberschrift": "DAS WAR KEIN GLÜCK",
+  "commit": "f1549453f11539c868b0bcbb0f7e3fe5d8af6a3b",
+  "branch": "claude/project-thread-mclbli"
 }
