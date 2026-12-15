@@ -6,5 +6,7 @@
   "mb": 39.2,
   "status": "fertig",
   "gebaut_am": "2026-12-16T00:59:03",
-  "ueberschrift": "EINFACH SAUBER"
+  "ueberschrift": "EINFACH SAUBER",
+  "commit": "3668da779160f0536f01352eb1638a33a708af45",
+  "branch": "claude/project-thread-mclbli"
 }
