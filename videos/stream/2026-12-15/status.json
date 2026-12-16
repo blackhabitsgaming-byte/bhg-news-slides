@@ -1,12 +1,10 @@
 {
   "datum": "2026-12-15",
-  "aufnahme": "2026-12-15 20-41-03.mp4",
-  "dauer_s": 75.3,
-  "kills": 19,
-  "mb": 39.2,
+  "aufnahme": "2026-12-15 23-38-10.mp4",
+  "dauer_s": 66.3,
+  "kills": 5,
+  "mb": 22.8,
   "status": "fertig",
-  "gebaut_am": "2026-12-16T00:59:03",
-  "ueberschrift": "EINFACH SAUBER",
-  "commit": "3668da779160f0536f01352eb1638a33a708af45",
-  "branch": "claude/project-thread-mclbli"
+  "gebaut_am": "2026-12-16T01:27:17",
+  "ueberschrift": "KEINE CHANCE FÜR SIE"
 }
