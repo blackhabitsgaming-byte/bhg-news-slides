@@ -6,5 +6,7 @@
   "mb": 22.8,
   "status": "fertig",
   "gebaut_am": "2026-12-16T01:27:17",
-  "ueberschrift": "KEINE CHANCE FÜR SIE"
+  "ueberschrift": "KEINE CHANCE FÜR SIE",
+  "commit": "2143fa4294e23655bc73016708b4d037c2ddfddf",
+  "branch": "claude/project-thread-mclbli"
 }
