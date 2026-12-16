@@ -6,5 +6,7 @@
   "mb": 45.0,
   "status": "fertig",
   "gebaut_am": "2026-12-16T20:05:04",
-  "ueberschrift": "SO GEHT DAS"
+  "ueberschrift": "SO GEHT DAS",
+  "commit": "1364c077603583d665f53c788a328fcc52d3d2e1",
+  "branch": "claude/project-thread-mclbli"
 }
