@@ -6,5 +6,7 @@
   "mb": 44.4,
   "status": "fertig",
   "gebaut_am": "2026-12-17T15:28:29",
-  "ueberschrift": "NIEMAND HAT DAMIT GERECHNET"
+  "ueberschrift": "NIEMAND HAT DAMIT GERECHNET",
+  "commit": "ac20379b2113351c0258f64e2aceb9421dfbdc64",
+  "branch": "claude/project-thread-mclbli"
 }
