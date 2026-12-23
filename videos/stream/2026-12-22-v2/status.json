@@ -6,5 +6,7 @@
   "mb": 23.8,
   "status": "fertig",
   "gebaut_am": "2026-12-23T10:09:47",
-  "ueberschrift": "KEIN ENTKOMMEN"
+  "ueberschrift": "KEIN ENTKOMMEN",
+  "commit": "92790cdc823689f17b317febe30c2c9c08fd8fdb",
+  "branch": "claude/project-thread-mclbli"
 }
