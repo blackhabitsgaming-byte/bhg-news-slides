@@ -1,0 +1,97 @@
+{
+  "datum": "2026-12-23",
+  "titel": "4 Mate-Typen",
+  "dauer_s": 68.9,
+  "mb": 23.2,
+  "clips": [
+    {
+      "datum": "2026-12-16",
+      "aufnahme": "2026-12-16 12-17-21.mp4",
+      "clip": "22_3K.mp4",
+      "karte": "Dust2",
+      "typ": 1,
+      "typ_text": "Der allein reinrennt und dann fragt, wo ihr wart",
+      "was": "3 Kills in 3 s",
+      "von_s": 3.5,
+      "bis_s": 12.5
+    },
+    {
+      "datum": "2026-12-16",
+      "aufnahme": "2026-12-16 12-17-21.mp4",
+      "clip": "13_2K.mp4",
+      "karte": "Anubis",
+      "typ": 1,
+      "typ_text": "Der allein reinrennt und dann fragt, wo ihr wart",
+      "was": "2 Kills",
+      "von_s": 4.0,
+      "bis_s": 9.8
+    },
+    {
+      "datum": "2026-12-22",
+      "aufnahme": "2026-12-22 21-10-12.mp4",
+      "clip": "01_2K.mp4",
+      "karte": "Nuke",
+      "typ": 2,
+      "typ_text": "Der nie callt, aber nach der Runde alles besser weiß",
+      "was": "2 Kills",
+      "von_s": 4.5,
+      "bis_s": 10.0
+    },
+    {
+      "datum": "2026-12-13",
+      "aufnahme": "2026-12-13 20-59-42.mp4",
+      "clip": "01_2K.mp4",
+      "karte": "Dust2",
+      "typ": 2,
+      "typ_text": "Der nie callt, aber nach der Runde alles besser weiß",
+      "was": "2 Kills",
+      "von_s": 4.0,
+      "bis_s": 12.0
+    },
+    {
+      "datum": "2026-12-22",
+      "aufnahme": "2026-12-22 21-10-12.mp4",
+      "clip": "06_2K.mp4",
+      "karte": "Mirage",
+      "typ": 2,
+      "typ_text": "Der nie callt, aber nach der Runde alles besser weiß",
+      "was": "2 Kills",
+      "von_s": 4.5,
+      "bis_s": 11.0
+    },
+    {
+      "datum": "2026-12-15",
+      "aufnahme": "2026-12-15 20-41-03.mp4",
+      "clip": "03_2K.mp4",
+      "karte": "Nuke",
+      "typ": 3,
+      "typ_text": "Der „Ich hatte ihn one-shot“ sagt",
+      "was": "AWP, 2 Kills",
+      "von_s": 4.0,
+      "bis_s": 10.0
+    },
+    {
+      "datum": "2026-12-16",
+      "aufnahme": "2026-12-16 12-17-21.mp4",
+      "clip": "18_2K.mp4",
+      "karte": "Nuke",
+      "typ": 3,
+      "typ_text": "Der „Ich hatte ihn one-shot“ sagt",
+      "was": "Pistole, 2 Kills in 1 s",
+      "von_s": 4.0,
+      "bis_s": 9.5
+    },
+    {
+      "datum": "2026-12-19",
+      "aufnahme": "2026-12-19 23-23-53.mp4",
+      "clip": "01_3K.mp4",
+      "karte": "Anubis",
+      "typ": 4,
+      "typ_text": "Der erst im 1 gegen 3 aufwacht",
+      "was": "allein übrig, Runde gewonnen",
+      "von_s": 27.0,
+      "bis_s": 46.0
+    }
+  ],
+  "status": "fertig"
+}
