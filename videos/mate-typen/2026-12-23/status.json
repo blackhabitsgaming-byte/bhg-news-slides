@@ -93,5 +93,5 @@
       "bis_s": 46.0
     }
   ],
-  "status": "fertig"
+  "status": "fertig",`n  "commit": "a7d6bd8e7678ed34f554184e5fcca42f1ac07e45",`n  "branch": "claude/project-thread-mclbli"
 }
