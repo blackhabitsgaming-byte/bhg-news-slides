@@ -1,0 +1,130 @@
+{
+  "datum": "2026-12-31",
+  "fassung": "2026-12-31-v2",
+  "titel": "Letzter Mann: A oder B?",
+  "pitch": "pitches/2026-12-30-1-clipliste.md",
+  "dauer_s": 73.9,
+  "mb": 22.7,
+  "hook": "DU BIST DER LETZTE. WAS MACHST DU?",
+  "lagen": [
+    {
+      "lage": 1,
+      "karte": "Ancient",
+      "aufnahme": "2026-12-19 23-23-53.mp4",
+      "einblendung": "1 GEGEN 2 · BOMBE LIEGT",
+      "band_ab_reel_s": 8.25,
+      "band_ab_aufnahme_s": 580.25,
+      "hud_bei_band_abgelesen": "Bombe liegt (Bomben-Symbol statt Uhr), Lebende CT 2 / T 1, Stand 1:5",
+      "option_a": "BOMBE NAH HALTEN",
+      "option_b": "WEG VOM PLATZ",
+      "im_reel_von_s": 0.0,
+      "standbild_s": [
+        8.6,
+        11.1
+      ],
+      "im_reel_bis_s": 27.1,
+      "teile_aufnahme_s": [
+        [
+          572.0,
+          580.6
+        ],
+        [
+          580.6
+        ],
+        [
+          580.6,
+          596.6
+        ]
+      ],
+      "kills_domi": 2,
+      "kills_aufnahme_s": [
+        586.0,
+        593.5
+      ],
+      "aufloesung": "Bleibt hinter der Kiste auf A, 2 Kills, T gewinnt die Runde (1:6)."
+    },
+    {
+      "lage": 2,
+      "karte": "Mirage",
+      "aufnahme": "2026-12-16 12-17-21.mp4",
+      "einblendung": "1 GEGEN 3 · NOCH 1:04",
+      "band_ab_reel_s": 34.35,
+      "band_ab_aufnahme_s": 11616.25,
+      "hud_bei_band_abgelesen": "1:04, Lebende CT 3 / T 1, Stand 2:1",
+      "option_a": "A ALLEIN ANGEHEN",
+      "option_b": "DURCH DEN UNDERPASS",
+      "im_reel_von_s": 27.1,
+      "standbild_s": [
+        34.6,
+        37.1
+      ],
+      "im_reel_bis_s": 59.2,
+      "teile_aufnahme_s": [
+        [
+          11609.0,
+          11616.5
+        ],
+        [
+          11616.5
+        ],
+        [
+          11616.5,
+          11627.5
+        ],
+        [
+          11644.5,
+          11655.6
+        ]
+      ],
+      "kills_domi": 2,
+      "kills_aufnahme_s": [
+        11624.5,
+        11651.0
+      ],
+      "aufloesung": "Dreht durch den Underpass, 2 Kills (1v2, dann 1v1), stirbt im 1v1, CT gewinnt (3:1). Laufweg 11627,5–11644,5 s herausgeschnitten, eigener Tod nicht im Bild."
+    },
+    {
+      "lage": 3,
+      "karte": "Anubis",
+      "aufnahme": "2026-12-17 22-57-04.mp4",
+      "einblendung": "1 GEGEN 5 · BOMBE DABEI · 1:29",
+      "band_ab_reel_s": 68.2,
+      "band_ab_aufnahme_s": 12463.0,
+      "hud_bei_band_abgelesen": "1:29, Lebende CT 5 / T 1, Stand 15:15",
+      "option_a": "RETTEN",
+      "option_b": "ALLEIN AUF A",
+      "im_reel_von_s": 59.2,
+      "standbild_s": [
+        68.2,
+        70.7
+      ],
+      "im_reel_bis_s": 70.7,
+      "teile_aufnahme_s": [
+        [
+          12454.0,
+          12463.0
+        ],
+        [
+          12463.0
+        ]
+      ],
+      "kills_domi": 0,
+      "kills_aufnahme_s": [],
+      "aufloesung": "offen (keine Auflösung im Reel)"
+    }
+  ],
+  "endkarte_ab_s": 70.7,
+  "ton": "OBS-Spur 1 komplett (inkl. Voice-Chat), −14 LUFS, Standbilder still",
+  "musik": {
+    "ergebnis": "nein",
+    "welche": null,
+    "je_lage": {
+      "1": "nein",
+      "2": "nein",
+      "3": "nein"
+    },
+    "methode": "automatisch, nicht abgehört: Spur 1 nur 23-56 % der Zeit über -45 dB (Musik wäre durchgehend), 0 % stabile Tonhöhen (Gegenprobe Musikbett: 100 % / 41 %); Desktop-Spur (OBS 6) nur Sprache/Stille. Zu hören: Spielgeräusche, Domi, Voice-Chat der Mitspieler."
+  },
+  "status": "fertig",
+  "gepostet": false
+}
