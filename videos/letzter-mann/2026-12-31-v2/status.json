@@ -125,6 +125,7 @@
     },
     "methode": "automatisch, nicht abgehört: Spur 1 nur 23-56 % der Zeit über -45 dB (Musik wäre durchgehend), 0 % stabile Tonhöhen (Gegenprobe Musikbett: 100 % / 41 %); Desktop-Spur (OBS 6) nur Sprache/Stille. Zu hören: Spielgeräusche, Domi, Voice-Chat der Mitspieler."
   },
+  "commit": "d1c167a",
   "status": "fertig",
   "gepostet": false
 }
